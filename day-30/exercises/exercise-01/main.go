@@ -3,14 +3,28 @@ package main
 
 import "fmt"
 
+// Exercise 01: Multiple Files in the Same Package
+//
+// Demonstrates how multiple Go files can belong to
+// the same package and share functions.
+
 func main() {
-	a := 20
-	b := 10
+	fmt.Println("Exercise 01: Package Fundamentals")
 
-	fmt.Println("Calculator Operations")
-	fmt.Println("---------------------")
-
-	fmt.Println("Addition:", Add(a, b))
-	fmt.Println("Subtraction:", Subtract(a, b))
-	fmt.Println("Multiplication:", Multiply(a, b))
+	fmt.Println("Addition:", add(10, 20))
+	fmt.Println("Subtraction:", subtract(20, 10))
+	fmt.Println("Multiplication:", multiply(10, 20))
 }
+
+func add(a, b int) int {
+	return a + b
+}
+
+func subtract(a, b int) int {
+	return a - b
+}
+
+func multiply(a, b int) int {
+	return a * b
+}
+
